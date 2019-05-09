@@ -1,5 +1,5 @@
 ## Project Overview
-* The purpose of this project was to create a "smart juice" machine that could be utilized at a gym or recreational center. The drink machine would allow you to enter your choice of drink and then dispense and mix that drink for you. The smart juice machine also has the capability of dispensing powder (protein powder, C4 powder). Adding the powder and mixing the drinks well were the main challenges of this project.
+The purpose of this project was to create a "smart juice" machine that could be utilized at a gym or recreational center. The drink machine would allow you to enter your choice of drink and then dispense and mix that drink for you. The smart juice machine also has the capability of dispensing powder (protein powder, C4 powder). Adding the powder and mixing the drinks well were the main challenges of this project.
 
 ## Components used
 * Diodes
@@ -11,4 +11,8 @@
 * Potentiometer
 * LCD display
 * DC motor
+
+## Design Process
+
+## References
  
