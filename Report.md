@@ -13,6 +13,6 @@ The purpose of this project was to create a "smart juice" machine that could be 
 * DC motor
 
 ## Design Process
-
+https://youtu.be/OGRrOnM3m-0 (behind the scenes view)
 ## References
  
