@@ -15,6 +15,7 @@ The purpose of this project was to create a "smart juice" machine that could be 
 ## Design Process
 
 ### Pumping System
+* For this project, 4 peristaltic pumps were ran off a 12 volt power supply. Trying to run these pumps of the Arduino board would pull too much current and break the board. Instead, 4 Arduino pins were used to trigger each of the 4 pumps using a simple transistor circuit:
 
 ### Keypad/LCD System
 
