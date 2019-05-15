@@ -21,7 +21,7 @@ The purpose of this project was to create a "smart juice" machine that could be 
 The arduino pins connect to the ends of the resistors to trigger the transistors to open and let the 12 volt power supply through to the pumps. The pumps would be wired to connect to the 2 sides of the diode. This circuit allowed us to run all 4 pumps and our 2 DC motors from the same 12 volt supply using 6 Arduino pins (for each motor and pump).
 
 ### Keypad/LCD System
-[Connor]
+The system used both a 4x3 keypad membrane and an LCD display as the user's interface. These two components functioned properly for a protoyping standpoint, but used up a combined total of 
 ### Powder & Mixing System
 One of the largest issues we came across when completing this project was the aspect of implementing protein powder into our drink dispenser. Our original plan was to have the protein powder dispense using an apparatus made from an up-cycled salt & pepper shaker like this:
 
