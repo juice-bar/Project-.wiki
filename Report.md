@@ -16,16 +16,43 @@ The purpose of this project was to create a "smart juice" machine that could be 
 
 ### Pumping System
 * For this project, 4 peristaltic pumps were ran off a 12 volt power supply. Trying to run these pumps of the Arduino board would pull too much current and break the board. Instead, 4 Arduino pins were used to trigger each of the 4 pumps using a simple transistor circuit:
-![transistors](https://user-images.githubusercontent.com/33844817/57733180-e4e0e400-766c-11e9-9ae0-729350360ecc.jpg)
+<img src="https://user-images.githubusercontent.com/33844817/57733180-e4e0e400-766c-11e9-9ae0-729350360ecc.jpg" data-canonical-src="Transistors" width="250" height="300" />
 
 The arduino pins connect to the ends of the resistors to trigger the transistors to open and let the 12 volt power supply through to the pumps. The pumps would be wired to connect to the 2 sides of the diode. This circuit allowed us to run all 4 pumps and our 2 DC motors from the same 12 volt supply using 6 Arduino pins (for each motor and pump).
 
 ### Keypad/LCD System
+[Connor]
+### Powder & Mixing System
+One of the largest issues we came across when completing this project was the aspect of implementing protein powder into our drink dispenser. Our original plan was to have the protein powder dispense using an apparatus made from an up-cycled salt & pepper shaker like this:
 
-### Powder System
+<img src="https://media.giphy.com/media/UTB6khdKjAINPJSqSm/giphy.gif" data-canonical-src="Powder Inside" width="200" height="100" />
+
+<img src="https://media.giphy.com/media/gGwLNUlFWqCOsXh0Y9/giphy.gif" data-canonical-src="Powder Outside" width="200" height="100" />
+
+However, we ran into the issue that the protein powder would not fall simply due to gravity, and that it needed something to agitate it. We solved this issue by inserting a dowel rod attached to a DC motor, wired exactly like like peristaltic pumps above. The dowel rod had a wide piece of cardboard attached to the end that would spin 180 degrees, agitating the powder and causing a small amount to fall through a hole cut in the bottom of the container holding the powder, sending it into a funnel and into the cup. The final structure for the powder dispenser can be seen below.
+
+<img src="https://i.imgur.com/3GUl9WH.jpg" data-canonical-src="Powder Dispenser" width="150" height="200" />
+
+A downside to our powder dispenser was the inconsistency of which the powder was dispensed. When discussing this during our demo, one professional mentioned using an auger agitator, pictured below, in order to accurately dispense a consistent amount of powder
+
+<img src="https://i.imgur.com/jZPzd11.jpg" data-canonical-src="Auger Agitator" width="200" height="250" />
+
+To the left of the powder dispenser, you can see another pump and dowel rod, which operates the device that blends our beverages. For this, we brainstormed multiple ideas, including having the blender run inside the cup while the drink was being dispensed, or having a blender that only comes down when called upon, but we decided that the best bet for our prototype was to have the blender right next to the drink dispenser, as shown below.
+
+<img src="https://i.imgur.com/T2cEf64.jpg" data-canonical-src="Powder Dispenser" width="300" height="200" />
+
+The blender, to our surprise, was an extremely efficient and effective way to blend our drinks, and completely blended the powder into liquid. It operates in the same way as the powder dispenser, using a DC motor, dowel rod, with the addition of a small whisk on the end. 
+
+A downside of this was that the entire drink dispenser would shake once the blender was turned on, given the speed at which it operated. This caused an immense amount of powder to be unintentionally dumped out of the dispenser. Upon revisiting this project, we would likely add a twisting cap, like in the gifs above, that would open and close the hole containing the powder, operated by a servo motor. 
+
+
 
 ### Physical Structure
+[Michael]
 
 https://youtu.be/OGRrOnM3m-0 (behind the scenes view)
+
+## Possible Improvements
+* Add a servo motor and auger agitator to the powder dispenser to prevent excess powder from coming out, as well as having a consistent amount of powder being dispensed
 ## References
  
