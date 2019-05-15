@@ -54,5 +54,5 @@ https://youtu.be/OGRrOnM3m-0 (behind the scenes view)
 
 ## Possible Improvements
 * Add a servo motor and auger agitator to the powder dispenser to prevent excess powder from coming out, as well as having a consistent amount of powder being dispensed
-## References
+
  
