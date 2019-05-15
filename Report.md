@@ -22,6 +22,7 @@ The Arduino pins connect to the ends of the resistors to trigger the transistors
 
 ### Keypad/LCD System
 The system used both a 4x3 keypad membrane and an LCD display as the user's interface. These two components functioned properly for a prototyping standpoint but used up a combined total of 13 pins on the Arduino Mega board. If the system was commercialized something like a touchscreen display would be a better use of pin space, more user-friendly and more aesthetically pleasing. The keypad served as the input to the system. In total, the machine could produce 8 drinks and values for each were stored in keys '1-8'. Key '9' was reserved for a dispensement of powder and key '0' was used to activate the stirrer. After selecting a drink, or powder/stirring function, pressing '#' would confirm your order and begin dispensing your drink, while '*' terminates the selection and allows the user to select a new drink. This is done through two switch statements in the code. 
+
 The LCD displays messages to the user dependant on which key is selected. The limiting factor of the LCD is its size, both physically and in written capability. It can only display a 16x2 amount of text, or 32 characters. Along with that, the display is difficult to read in some lighting and due to small text. Once more, a large touch screen display would be a much better tool used in a future design applications.
 
 ### Powder & Mixing System
