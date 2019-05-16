@@ -12,6 +12,8 @@ The purpose of this project was to create a "smart juice" machine that could be 
 * LCD display
 * DC motor
 
+A full list of parts, their prices, and quantities, as well as a time estimation, can be found [here](https://github.com/juice-bar/Project-/wiki/Cost-Time-Tables).
+
 ## Design Process
 
 ### Pumping System
@@ -56,6 +58,9 @@ While not a part of the computer engineering, the chassis for our project did ta
 [The video showing off the project can be found here](https://youtu.be/gtb3rw8WiuU)
 
 ## Possible Improvements
-* Add a servo motor and auger agitator to the powder dispenser to prevent excess powder from coming out, as well as having a consistent amount of powder being dispensed
+* Add a servo motor to the powder dispenser to prevent excess powder from coming out.
+* Implement an auger agitator to allow for a consistent amount of powder being dispensed.
+* Decrease size of physical structure
+* Implement an interactive touchscreen display.
 
  
