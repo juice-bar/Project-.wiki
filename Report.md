@@ -51,9 +51,9 @@ A downside of this was that the entire drink dispenser would shake once the blen
 
 
 ### Physical Structure
-[Michael]
+While not a part of the computer engineering, the chassis for our project did take a substantial effort to put together. The main frame is made of particleboard and shelf backing, held together with screws. This created a sturdy frame for us to enclose the project. I had designed the chassis to hold up to six 2-liter bottles side-by-side, so it ended up being much larger than needed. It could have been reduced in size greatly to accommodate a smaller space. The rest of the structure was made of cardboard, and a wire mesh surface was created to allow excess liquids to cleanly pass through into a waste bin. 
 
-https://youtu.be/OGRrOnM3m-0 (behind the scenes view)
+[The video showing off the project can be found here](https://youtu.be/gtb3rw8WiuU)
 
 ## Possible Improvements
 * Add a servo motor and auger agitator to the powder dispenser to prevent excess powder from coming out, as well as having a consistent amount of powder being dispensed
